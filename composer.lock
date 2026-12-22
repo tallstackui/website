@@ -6675,16 +6675,16 @@
         },
         {
             "name": "tallstackui/tallstackui",
-            "version": "v4.8.0",
+            "version": "v4.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tallstackui/tallstackui.git",
-                "reference": "545bcf4fef21c971ffa351acda08333ab83536dc"
+                "reference": "76898bdc0b966a11a4541661679bcfdce8307878"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tallstackui/tallstackui/zipball/545bcf4fef21c971ffa351acda08333ab83536dc",
-                "reference": "545bcf4fef21c971ffa351acda08333ab83536dc",
+                "url": "https://api.github.com/repos/tallstackui/tallstackui/zipball/76898bdc0b966a11a4541661679bcfdce8307878",
+                "reference": "76898bdc0b966a11a4541661679bcfdce8307878",
                 "shasum": ""
             },
             "require": {
@@ -6743,7 +6743,7 @@
             "description": "TallStackUI is a powerful suite of Blade components that elevate your workflow of Livewire applications.",
             "support": {
                 "issues": "https://github.com/tallstackui/tallstackui/issues",
-                "source": "https://github.com/tallstackui/tallstackui/tree/v4.8.0"
+                "source": "https://github.com/tallstackui/tallstackui/tree/v4.10.0"
             },
             "funding": [
                 {
@@ -6751,8 +6751,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-19T19:33:23+00:00",
-            "published-time": "2026-11-19T19:33:45+00:00"
+            "time": "2026-12-22T00:24:24+00:00",
+            "published-time": "2026-12-22T00:24:57+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
