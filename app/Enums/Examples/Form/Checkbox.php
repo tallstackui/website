@@ -21,6 +21,16 @@ class Checkbox
     <x-checkbox label="Disabled" checked disabled />
     HTML;
 
+    public const string ASTERISK = <<<'HTML'
+    <x-checkbox label="I agree to the terms" required />
+
+    <x-checkbox required>
+        <x-slot:label>
+            I agree to the <a href="#">terms and conditions</a>
+        </x-slot:label>
+    </x-checkbox>
+    HTML;
+
     public const string HTML = <<<'HTML'
     <x-checkbox>
         <x-slot:label>

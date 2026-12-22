@@ -25,7 +25,26 @@ class Input
     HTML;
 
     public const string ASTERISK = <<<'HTML'
+    <x-input label="Name" hint="Insert your name" required />
+    HTML;
+
+    public const string ASTERISK_LABEL = <<<'HTML'
     <x-input label="Name *" hint="Insert your name" />
+    HTML;
+
+    public const string ASTERISK_CONDITIONAL = <<<'HTML'
+    <x-input :label="__('Name')" :required="$mandatory" />
+    HTML;
+
+    public const string ASTERISK_CUSTOMIZATION = <<<'HTML'
+    TallStackUi::customize()
+        ->form('label')
+        ->block('asterisk', 'font-bold text-orange-500');
+
+    // Checkbox and Toggle
+    TallStackUi::customize()
+        ->wrapper('radio')
+        ->block('label.asterisk', 'font-bold text-orange-500');
     HTML;
 
     public const string ICONS = <<<'HTML'

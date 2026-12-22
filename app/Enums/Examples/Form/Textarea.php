@@ -11,7 +11,7 @@ class Textarea
     HTML;
 
     public const string ASTERISK = <<<'HTML'
-    <x-textarea label="Description *" />
+    <x-textarea label="Description" required />
     HTML;
 
     public const string RESIZE = <<<'HTML'

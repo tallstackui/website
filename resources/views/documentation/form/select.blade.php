@@ -161,11 +161,11 @@
         anchor="styled-required"
     >
         <x-preview language="blade" :contents="$styledRequired">
-            <x-select.styled :options="[1, 2, 3]" required />
+            <x-select.styled label="Number" :options="[1, 2, 3]" required />
         </x-preview>
         <x-warning class="mt-4">
             The user will not be able to deselect the selected option after
-            selecting an option.
+            selecting an option. The label also displays an asterisk.
         </x-warning>
     </x-section>
     <x-section title="Multiple" anchor="styled-multiple">

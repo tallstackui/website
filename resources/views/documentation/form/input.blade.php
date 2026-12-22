@@ -36,10 +36,44 @@
     <x-section
         title="Required Label Indicator"
         description="An option to display an asterisk indicating that the field is required."
+        new
     >
-        <x-preview language="blade" :contents="$asterisk">
-            <x-input label="Name *" hint="Insert your name" />
-        </x-preview>
+        <div class="space-y-4">
+            <p>
+                The
+                <x-block>required</x-block>
+                attribute displays the asterisk next to the label, so the label
+                text can come straight from a translation:
+            </p>
+            <x-preview language="blade" :contents="$asterisk">
+                <x-input label="Name" hint="Insert your name" required />
+            </x-preview>
+            <x-code language="blade" :contents="$asteriskConditional" />
+            <p>
+                To display the asterisk without making the field required, end
+                the label with a space and an asterisk. With both, only one
+                asterisk is displayed:
+            </p>
+            <x-preview language="blade" :contents="$asteriskLabel">
+                <x-input label="Name *" hint="Insert your name" />
+            </x-preview>
+            <x-warning info>
+                This works in every form component with a label: Autocomplete,
+                Checkbox, Color, Currency, Date, Editor, Input, Input Select,
+                Number, Password, Pin, Range, Select, Signature, Swap, Tag,
+                Textarea, Time, Toggle, Upload and Upload Async. A single Radio
+                is one option of many, so use
+                <x-block>required</x-block>
+                on the Radio Group instead.
+            </x-warning>
+            <x-warning>
+                Except for Checkbox and Toggle, a label passed through the
+                <x-block>label</x-block>
+                slot is displayed as it is, without the asterisk.
+            </x-warning>
+            <p>You can change the color of the asterisk:</p>
+            <x-code language="php" :contents="$asteriskCustomization" />
+        </div>
     </x-section>
     <x-section title="Icon Slot">
         <x-preview language="blade" :contents="$icons">

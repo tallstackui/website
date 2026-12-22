@@ -31,6 +31,33 @@
             </div>
         </x-preview>
     </x-section>
+    <x-section
+        title="Required Label Indicator"
+        description="An option to display an asterisk indicating that the field is required."
+        new
+    >
+        <x-preview language="blade" :contents="$asterisk">
+            <div class="space-y-2">
+                <x-toggle label="I agree to the terms" required />
+                <x-toggle required>
+                    <x-slot:label>
+                        I agree to the
+                        <a href="#">terms and conditions</a>
+                    </x-slot>
+                </x-toggle>
+            </div>
+        </x-preview>
+        <p class="mt-4">
+            See the
+            <a
+                href="{{ route("documentation", ["form", "input"]) . "#required-label-indicator" }}"
+                class="underline"
+            >
+                Input page
+            </a>
+            for the other ways to display it.
+        </p>
+    </x-section>
     <x-section title="Label Slot">
         <x-preview language="blade" :contents="$html">
             <x-toggle>

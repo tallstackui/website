@@ -150,6 +150,7 @@ form:
         - Basic Usage
         - Label
         - Readonly & Disabled
+        - Required Label Indicator
         - Label Slot
         - Label Slot at Left
         - Label Alignment
@@ -202,6 +203,7 @@ form:
     - Basic Usage
     - Label
     - Readonly & Disabled
+    - Required Label Indicator
     - Label Slot
     - Label Slot at Left
     - Label Alignment

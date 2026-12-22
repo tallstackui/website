@@ -75,10 +75,10 @@
     </x-section>
     <x-section
         title="Required"
-        description="An option to adjust the time to the current one without the possibility of clearing the input."
+        description="An option to adjust the time to the current one without the possibility of clearing the input. The label also displays an asterisk."
     >
         <x-preview language="blade" :contents="$required">
-            <x-time format="24" required />
+            <x-time format="24" label="Time" required />
         </x-preview>
     </x-section>
     <x-section

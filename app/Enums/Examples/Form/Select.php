@@ -66,7 +66,7 @@ class Select
     HTML;
 
     public const string STYLED_REQUIRED = <<<'HTML'
-    <x-select.styled :options="[1,2,3]" required />
+    <x-select.styled label="Number" :options="[1,2,3]" required />
     HTML;
 
     public const string STYLED_MULTIDIMENSIONAL = <<<'HTML'

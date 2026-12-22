@@ -15,7 +15,7 @@ class Password
     HTML;
 
     public const string ASTERISK = <<<'HTML'
-    <x-password label="Password *" hint="Insert your password" value="TallStackUi" />
+    <x-password label="Password" hint="Insert your password" value="TallStackUi" required />
     HTML;
 
     public const string READONLY_DISABLED = <<<'HTML'

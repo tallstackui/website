@@ -31,10 +31,21 @@
     <x-section
         title="Required Label Indicator"
         description="An option to display an asterisk indicating that the field is required."
+        new
     >
         <x-preview language="blade" :contents="$asterisk">
-            <x-textarea label="Description *" />
+            <x-textarea label="Description" required />
         </x-preview>
+        <p class="mt-4">
+            See the
+            <a
+                href="{{ route("documentation", ["form", "input"]) . "#required-label-indicator" }}"
+                class="underline"
+            >
+                Input page
+            </a>
+            for the other ways to display it.
+        </p>
     </x-section>
     <x-section title="Resize">
         <x-preview language="blade" :contents="$resize">

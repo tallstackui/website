@@ -20,6 +20,16 @@ class Toggle
     <x-toggle label="Disabled" checked disabled />
     HTML;
 
+    public const string ASTERISK = <<<'HTML'
+    <x-toggle label="I agree to the terms" required />
+
+    <x-toggle required>
+        <x-slot:label>
+            I agree to the <a href="#">terms and conditions</a>
+        </x-slot:label>
+    </x-toggle>
+    HTML;
+
     public const string HTML = <<<'HTML'
     <x-toggle>
         <x-slot:label>

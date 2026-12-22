@@ -36,7 +36,7 @@ class Time
     HTML;
 
     public const string REQUIRED = <<<'HTML'
-    <x-time required />
+    <x-time label="Time" required />
     HTML;
 
     public const string HELPER = <<<'HTML'
